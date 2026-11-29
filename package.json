@@ -1,0 +1,121 @@
+{
+  "name": "more-dark-themes",
+  "displayName": "More Dark Themes",
+  "version": "0.2.0",
+  "publisher": "brothermoreno",
+  "description": "17 temas oscuros con efecto vidrio y colores saturados: Navy, Graphite, Lavender, Aqua, Grape, Emerald, Clear (transparente), Ocean Mist, Copper, Deep Space, Paprika, Neutral, Charcoal, Ink, Wine, Terminal y Midnight.",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "glass",
+    "transparent",
+    "pastel",
+    "terminal",
+    "color-theme"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brotherMoreno/more-dark-themes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brotherMoreno/more-dark-themes/issues"
+  },
+  "homepage": "https://github.com/brotherMoreno/more-dark-themes#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "More Dark Navy Glass",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-navy-color-theme.json"
+      },
+      {
+        "label": "More Dark Graphite Glass",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-graphite-color-theme.json"
+      },
+      {
+        "label": "More Dark Lavender",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-lavender-color-theme.json"
+      },
+      {
+        "label": "More Dark Aqua",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-aqua-color-theme.json"
+      },
+      {
+        "label": "More Dark Grape",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-grape-color-theme.json"
+      },
+      {
+        "label": "More Dark Emerald",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-emerald-color-theme.json"
+      },
+      {
+        "label": "More Dark Clear (Transparent)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-clear-color-theme.json"
+      },
+      {
+        "label": "More Dark Terminal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-terminal-color-theme.json"
+      },
+      {
+        "label": "More Dark Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-midnight-color-theme.json"
+      },
+      {
+        "label": "More Dark Ocean Mist",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-oceanmist-color-theme.json"
+      },
+      {
+        "label": "More Dark Copper",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-copper-color-theme.json"
+      },
+      {
+        "label": "More Dark Deep Space",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-deepspace-color-theme.json"
+      },
+      {
+        "label": "More Dark Paprika",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-paprika-color-theme.json"
+      },
+      {
+        "label": "More Dark Neutral",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-neutral-color-theme.json"
+      },
+      {
+        "label": "More Dark Charcoal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-charcoal-color-theme.json"
+      },
+      {
+        "label": "More Dark Ink",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-ink-color-theme.json"
+      },
+      {
+        "label": "More Dark Wine",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-wine-color-theme.json"
+      }
+    ]
+  }
+}
