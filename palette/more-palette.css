@@ -1,0 +1,15 @@
+:root {
+  --more-background: #17151f;
+  --more-currentLine: #24232c;
+  --more-selection: #39395d;
+  --more-foreground: #f4f4f6;
+  --more-comment: #807ba4;
+  --more-accent: #8b8df0;
+  --more-keyword: #b79cff;
+  --more-function: #6badf8;
+  --more-string: #7af5a8;
+  --more-type: #ffe066;
+  --more-number: #ffa66b;
+  --more-variable: #ff6fb5;
+  --more-builtin: #52e5e7;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "More Default Palette",
+  "version": "1.2.0",
+  "colors": {
+    "background": "#17151f",
+    "currentLine": "#24232c",
+    "selection": "#39395d",
+    "foreground": "#f4f4f6",
+    "comment": "#807ba4",
+    "accent": "#8b8df0",
+    "keyword": "#b79cff",
+    "function": "#6badf8",
+    "string": "#7af5a8",
+    "type": "#ffe066",
+    "number": "#ffa66b",
+    "variable": "#ff6fb5",
+    "builtin": "#52e5e7"
+  }
+}
