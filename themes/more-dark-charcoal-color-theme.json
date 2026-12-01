@@ -2,6 +2,7 @@
   "$schema": "vscode://schemas/color-theme",
   "name": "More Dark Charcoal",
   "type": "dark",
+  "semanticHighlighting": true,
   "colors": {
     "editor.background": "#222222",
     "editor.foreground": "#ededed",
@@ -130,10 +131,18 @@
     "scrollbarSlider.hoverBackground": "#ffffff2e",
     "scrollbarSlider.activeBackground": "#ffffff40",
     "minimap.background": "#00000000",
-    "widget.shadow": "#00000066"
+    "widget.shadow": "#00000066",
+    "editorBracketHighlight.foreground1": "#ffd166",
+    "editorBracketHighlight.foreground2": "#bc65fb",
+    "editorBracketHighlight.foreground3": "#5cd6ff",
+    "editorBracketHighlight.foreground4": "#ff6b8a",
+    "editorBracketHighlight.foreground5": "#ff9f5c",
+    "editorBracketHighlight.foreground6": "#65fb92",
+    "editorBracketHighlight.unexpectedBracket.foreground": "#ff6b8a"
   },
   "tokenColors": [
     {
+      "name": "Comentarios",
       "scope": [
         "comment",
         "punctuation.definition.comment"
@@ -144,90 +153,253 @@
       }
     },
     {
+      "name": "Docstrings y documentación",
       "scope": [
-        "string",
-        "string.quoted"
+        "comment.block.documentation",
+        "string.quoted.docstring"
       ],
       "settings": {
-        "foreground": "#a3f55c"
+        "foreground": "#8a8a8a",
+        "fontStyle": "italic"
       }
     },
     {
+      "name": "Strings",
       "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "string.interpolated",
+        "punctuation.definition.string",
+        "storage.type.string"
+      ],
+      "settings": {
+        "foreground": "#65fb92"
+      }
+    },
+    {
+      "name": "Escapes, regex y marcadores de formato",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp",
+        "constant.other.character-class.regexp",
+        "keyword.operator.quantifier.regexp",
+        "constant.character.format.placeholder",
+        "punctuation.definition.template-expression",
+        "punctuation.section.embedded"
+      ],
+      "settings": {
+        "foreground": "#65fbf1"
+      }
+    },
+    {
+      "name": "Números y constantes",
+      "scope": [
+        "constant",
         "constant.numeric",
         "constant.language",
-        "constant.character"
+        "constant.other",
+        "constant.character",
+        "variable.other.constant",
+        "variable.other.enummember",
+        "support.constant",
+        "entity.name.constant",
+        "keyword.other.unit"
       ],
       "settings": {
         "foreground": "#ff9f5c"
       }
     },
     {
-      "scope": [
-        "keyword",
-        "storage",
-        "storage.type"
-      ],
-      "settings": {
-        "foreground": "#ff6ec7"
-      }
-    },
-    {
-      "scope": [
-        "keyword.operator"
-      ],
-      "settings": {
-        "foreground": "#5cd6ff"
-      }
-    },
-    {
-      "scope": [
-        "entity.name.function",
-        "support.function",
-        "meta.function-call"
-      ],
-      "settings": {
-        "foreground": "#5cd6ff"
-      }
-    },
-    {
-      "scope": [
-        "entity.name.type",
-        "entity.name.class",
-        "support.class",
-        "support.type"
-      ],
-      "settings": {
-        "foreground": "#ffd166"
-      }
-    },
-    {
+      "name": "Variables, atributos y claves",
       "scope": [
         "variable",
-        "variable.other"
-      ],
-      "settings": {
-        "foreground": "#ededed"
-      }
-    },
-    {
-      "scope": [
-        "variable.parameter"
-      ],
-      "settings": {
-        "foreground": "#ffb4a2",
-        "fontStyle": "italic"
-      }
-    },
-    {
-      "scope": [
-        "entity.name.tag"
+        "variable.other",
+        "variable.other.readwrite",
+        "meta.definition.variable",
+        "variable.other.property",
+        "variable.other.object.property",
+        "variable.other.member",
+        "support.variable.property",
+        "meta.object-literal.key",
+        "meta.property.object",
+        "meta.attribute.python",
+        "meta.member.access.python",
+        "support.type.property-name"
       ],
       "settings": {
         "foreground": "#ff6b8a"
       }
     },
     {
+      "name": "Parámetros",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#ff6b8a",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "self / this / cls",
+      "scope": [
+        "variable.language",
+        "variable.language.this",
+        "variable.language.self",
+        "variable.language.special.self",
+        "variable.language.special.cls",
+        "variable.parameter.function.language.special.self",
+        "variable.parameter.function.language.special.cls"
+      ],
+      "settings": {
+        "foreground": "#ffd166",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Palabras clave",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "keyword.control.flow",
+        "keyword.control.import",
+        "keyword.other",
+        "storage",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#bc65fb"
+      }
+    },
+    {
+      "name": "Operadores",
+      "scope": [
+        "keyword.operator",
+        "keyword.operator.assignment",
+        "keyword.operator.arithmetic",
+        "keyword.operator.comparison",
+        "keyword.operator.relational",
+        "keyword.operator.ternary",
+        "punctuation.separator.key-value"
+      ],
+      "settings": {
+        "foreground": "#65fbf1"
+      }
+    },
+    {
+      "name": "Operadores en palabras (and, or, not, in, new, typeof)",
+      "scope": [
+        "keyword.operator.logical.python",
+        "keyword.operator.word",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.wordlike",
+        "keyword.operator.instanceof",
+        "keyword.operator.typeof",
+        "keyword.operator.delete"
+      ],
+      "settings": {
+        "foreground": "#bc65fb"
+      }
+    },
+    {
+      "name": "Funciones y métodos",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call.generic",
+        "entity.name.function.member",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#5cd6ff"
+      }
+    },
+    {
+      "name": "Built-ins: funciones (print, len, __init__)",
+      "scope": [
+        "support.function.builtin",
+        "support.variable.magic",
+        "support.function.magic",
+        "support.class.console",
+        "support.function.console"
+      ],
+      "settings": {
+        "foreground": "#65fbf1"
+      }
+    },
+    {
+      "name": "Built-ins: tipos (str, int, float)",
+      "scope": [
+        "support.type.python",
+        "support.type.builtin",
+        "support.class.builtin",
+        "support.type.primitive",
+        "storage.type.primitive"
+      ],
+      "settings": {
+        "foreground": "#ffd166"
+      }
+    },
+    {
+      "name": "Decoradores y anotaciones",
+      "scope": [
+        "entity.name.function.decorator",
+        "meta.function.decorator",
+        "punctuation.definition.decorator",
+        "meta.decorator",
+        "meta.annotation",
+        "storage.type.annotation"
+      ],
+      "settings": {
+        "foreground": "#5cd6ff"
+      }
+    },
+    {
+      "name": "Clases y tipos",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.other.inherited-class",
+        "support.class",
+        "support.type",
+        "entity.name.type.class",
+        "entity.name.type.interface",
+        "entity.name.type.enum",
+        "entity.name.type.alias",
+        "support.class.component"
+      ],
+      "settings": {
+        "foreground": "#ffd166"
+      }
+    },
+    {
+      "name": "Módulos y espacios de nombres",
+      "scope": [
+        "entity.name.namespace",
+        "entity.name.module",
+        "support.module",
+        "entity.name.type.module",
+        "entity.name.type.namespace"
+      ],
+      "settings": {
+        "foreground": "#ffd166"
+      }
+    },
+    {
+      "name": "Etiquetas HTML/XML",
+      "scope": [
+        "entity.name.tag",
+        "meta.tag"
+      ],
+      "settings": {
+        "foreground": "#ff6b8a"
+      }
+    },
+    {
+      "name": "Atributos de etiquetas",
       "scope": [
         "entity.other.attribute-name"
       ],
@@ -236,25 +408,61 @@
       }
     },
     {
+      "name": "CSS: selectores de clase e id",
       "scope": [
-        "support.type.property-name",
-        "meta.object-literal.key"
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css"
       ],
       "settings": {
-        "foreground": "#6ee7d0"
+        "foreground": "#ffd166"
       }
     },
     {
+      "name": "CSS: pseudo-clases",
       "scope": [
-        "punctuation"
+        "entity.other.attribute-name.pseudo-class.css",
+        "entity.other.attribute-name.pseudo-element.css"
       ],
       "settings": {
-        "foreground": "#8a8a8a"
+        "foreground": "#bc65fb"
       }
     },
     {
+      "name": "CSS: valores y funciones",
       "scope": [
-        "markup.heading"
+        "support.constant.property-value.css",
+        "support.constant.color.css"
+      ],
+      "settings": {
+        "foreground": "#ff9f5c"
+      }
+    },
+    {
+      "name": "CSS: funciones",
+      "scope": [
+        "support.function.misc.css",
+        "support.function.transform.css"
+      ],
+      "settings": {
+        "foreground": "#5cd6ff"
+      }
+    },
+    {
+      "name": "CSS: variables",
+      "scope": [
+        "variable.css",
+        "variable.argument.css"
+      ],
+      "settings": {
+        "foreground": "#ff6b8a"
+      }
+    },
+    {
+      "name": "Markdown: títulos",
+      "scope": [
+        "markup.heading",
+        "entity.name.section",
+        "punctuation.definition.heading"
       ],
       "settings": {
         "foreground": "#a3f55c",
@@ -262,6 +470,7 @@
       }
     },
     {
+      "name": "Markdown: negrita",
       "scope": [
         "markup.bold"
       ],
@@ -271,29 +480,136 @@
       }
     },
     {
+      "name": "Markdown: cursiva",
       "scope": [
         "markup.italic"
       ],
       "settings": {
-        "foreground": "#ff6ec7",
+        "foreground": "#bc65fb",
         "fontStyle": "italic"
       }
     },
     {
+      "name": "Markdown: código y enlaces",
       "scope": [
-        "markup.underline.link"
+        "markup.inline.raw",
+        "markup.fenced_code",
+        "markup.underline.link",
+        "string.other.link"
       ],
       "settings": {
         "foreground": "#5cd6ff"
       }
     },
     {
+      "name": "Markdown: citas y listas",
       "scope": [
-        "invalid"
+        "markup.quote",
+        "markup.list",
+        "punctuation.definition.list"
+      ],
+      "settings": {
+        "foreground": "#ff6b8a"
+      }
+    },
+    {
+      "name": "Diff: agregado",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#a3f55c"
+      }
+    },
+    {
+      "name": "Diff: eliminado",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#ff6b8a"
+      }
+    },
+    {
+      "name": "Diff: cambiado",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#ffd166"
+      }
+    },
+    {
+      "name": "Puntuación y corchetes",
+      "scope": [
+        "punctuation",
+        "meta.brace",
+        "punctuation.section",
+        "punctuation.separator",
+        "punctuation.terminator",
+        "punctuation.accessor",
+        "punctuation.definition.tag",
+        "punctuation.definition.parameters",
+        "punctuation.separator.period"
+      ],
+      "settings": {
+        "foreground": "#b0b0b0"
+      }
+    },
+    {
+      "name": "Inválido",
+      "scope": [
+        "invalid",
+        "invalid.illegal"
       ],
       "settings": {
         "foreground": "#ff6b8a"
       }
     }
-  ]
+  ],
+  "semanticTokenColors": {
+    "namespace": "#ffd166",
+    "module": "#ffd166",
+    "class": "#ffd166",
+    "interface": "#ffd166",
+    "enum": "#ffd166",
+    "struct": "#ffd166",
+    "type": "#ffd166",
+    "typeParameter": {
+      "foreground": "#ffd166",
+      "fontStyle": "italic"
+    },
+    "class.defaultLibrary": "#ffd166",
+    "type.defaultLibrary": "#ffd166",
+    "variable.defaultLibrary": "#ffd166",
+    "function": "#5cd6ff",
+    "method": "#5cd6ff",
+    "member": "#5cd6ff",
+    "event": "#5cd6ff",
+    "decorator": "#5cd6ff",
+    "macro": "#5cd6ff",
+    "function.defaultLibrary": "#65fbf1",
+    "method.defaultLibrary": "#65fbf1",
+    "magicFunction": "#65fbf1",
+    "intrinsic": "#65fbf1",
+    "variable": "#ff6b8a",
+    "property": "#ff6b8a",
+    "parameter": {
+      "foreground": "#ff6b8a",
+      "fontStyle": "italic"
+    },
+    "selfParameter": {
+      "foreground": "#ffd166",
+      "fontStyle": "italic"
+    },
+    "clsParameter": {
+      "foreground": "#ffd166",
+      "fontStyle": "italic"
+    },
+    "variable.readonly": "#ff9f5c",
+    "variable.constant": "#ff9f5c",
+    "property.readonly": "#ff9f5c",
+    "enumMember": "#ff9f5c",
+    "label": "#ff9f5c"
+  }
 }
