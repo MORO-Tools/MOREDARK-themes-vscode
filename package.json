@@ -1,9 +1,9 @@
 {
   "name": "more-dark-themes",
   "displayName": "More Dark Themes",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "publisher": "brothermoreno",
-  "description": "17 temas oscuros con efecto vidrio y colores saturados: Navy, Graphite, Lavender, Aqua, Grape, Emerald, Clear (transparente), Ocean Mist, Copper, Deep Space, Paprika, Neutral, Charcoal, Ink, Wine, Terminal y Midnight.",
+  "description": "18 temas oscuros con efecto vidrio y una paleta por defecto para crear los tuyos.",
   "license": "MIT",
   "icon": "images/icon.png",
   "engines": {
@@ -16,21 +16,27 @@
     "theme",
     "dark",
     "glass",
-    "transparent",
+    "color-theme",
+    "palette",
+    "more",
     "pastel",
-    "terminal",
-    "color-theme"
+    "terminal"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/brotherMoreno/more-dark-themes.git"
+    "url": "https://github.com/more-tools/more-dark-themes.git"
   },
   "bugs": {
-    "url": "https://github.com/brotherMoreno/more-dark-themes/issues"
+    "url": "https://github.com/more-tools/more-dark-themes/issues"
   },
-  "homepage": "https://github.com/brotherMoreno/more-dark-themes#readme",
+  "homepage": "https://github.com/more-tools/more-dark-themes#readme",
   "contributes": {
     "themes": [
+      {
+        "label": "More Dark Default",
+        "uiTheme": "vs-dark",
+        "path": "./themes/more-dark-default-color-theme.json"
+      },
       {
         "label": "More Dark Navy Glass",
         "uiTheme": "vs-dark",
@@ -62,7 +68,7 @@
         "path": "./themes/more-dark-emerald-color-theme.json"
       },
       {
-        "label": "More Dark Clear (Transparent)",
+        "label": "More Dark Clear",
         "uiTheme": "vs-dark",
         "path": "./themes/more-dark-clear-color-theme.json"
       },
@@ -117,5 +123,9 @@
         "path": "./themes/more-dark-wine-color-theme.json"
       }
     ]
+  },
+  "galleryBanner": {
+    "color": "#17151f",
+    "theme": "dark"
   }
 }
