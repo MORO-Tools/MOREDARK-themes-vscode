@@ -24,12 +24,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/more-tools/more-dark-themes.git"
+    "url": "https://github.com/MORO-Tools/MOREDARK-themes-vscode.git"
   },
   "bugs": {
-    "url": "https://github.com/more-tools/more-dark-themes/issues"
+    "url": "https://github.com/MORO-Tools/MOREDARK-themes-vscode/issues"
   },
-  "homepage": "https://github.com/more-tools/more-dark-themes#readme",
+  "homepage": "https://github.com/MORO-Tools/MOREDARK-themes-vscode#readme",
   "contributes": {
     "themes": [
       {
